@@ -4,6 +4,6 @@
 <ul>
   <li>the ESP32 board</li>
   <li>the stereo DAC card</li>
-  <li>the FORTH language with ESP32forth version 7.0.7.21a</li>
+  <li>the FORTH language with ESP32forth VSC version 1.0.5+</li>
 </ul>
 <img src="bannerESP32synth.jpg"/>
